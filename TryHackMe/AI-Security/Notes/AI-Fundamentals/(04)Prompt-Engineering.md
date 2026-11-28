@@ -1,0 +1,86 @@
+# Prompt Engineering
+## Intro 
+We'll go over some LLM fundamentals to then understand how to utilize them effectively for your particular task.
+
+Learning Objectives. 
+- Understanding what tokens are and how LLMs process text.
+- Grasp nondeterminism and why LLMs produce variable outputs
+- Control model behaviour using temperature, max tokens, and top-p
+- Understand the four pillars of effective prompt engineering
+- Recognise the difference between system and user prompts
+- Understand key prompting techniques
+
+## LLM Fundamentals
+
+### Understanding Tokens
+When you submit your prompt the LLM will divide your human text into **"tokens"** which are the smallest unit it understands. Thinking of them as segments or chunks of your human text, these tokens are assigned a unique number and the model must predict what token (number) should come next. Different models use different tokenisation methods. GPT uses Byte-Pair Encoding BERT uses WordPiece. So the same sentence will produce different token sequences depending which model you're using. 
+
+**EXAMPLE**  
+Hello how are you?  
+gpt-4/gpt-3.-turbo/text-embedding-ada-002:  
+[9906, 1268, 527, 499, 30]  
+
+Hello how are you?  
+Claude:  
+[10002, 1369, 570, 583, 35]  
+> These values were provided by [Hugging Face's Tokenizer Playground](https://huggingface.co/spaces/Xenova/the-tokenizer-playground)
+
+### Determinism vs Nondeterminism
+Nondeterminism - outputs vary, even when provided with identical inputs
+Determinism - inputs produce the same output
+
+Unlike traditional software where identica inputs are expected to produce identical outputs, a prompts output will vary. Parameters like temperature can reduce randomness, but cannot eliminate it entirely. 
+
+At the core, any defense and mitigation may work on malicious prompt one time and fail another. This is a key characterist of LLMs and poses a massive challenge to the security community and industry. 
+
+### Contorlling the Chaos
+The black box of LLM is a probability machine that weighs hundreds of thousands of new words. The model statistically calculates which tokens are likely based on patterns from training. But you can control the probability. We can use parameters to steer the models behavior from regid precision to wil creativity with parameters like: 
+- Temperature: The Randomness Dial
+- Max Tokens: The Length Limiter
+- Top-p: The Alternative Randomness Dial
+
+Temperature - a numerical value, commonly ranging from 0.0-2.0 (which can vary by provider) and controls how adventurous a model is when picking the next word. 
+
+| Temperature Range | Behavior | Use Case | 
+|---|---|---|
+| 0.0 - 0.3 | Always picks the most probable token; closest to determinism | Code generation, data extraction, factual Q&A |
+| 0.7 - 1.0 | Samples from a wider distribution; more variety and creativity | Brainstorming, storytelling, marketing copy |
+| 1.2 - 1.5 | Coherence begins to break down; unpredictable outputs | Experimental use only | 
+| 1.5+ | Low probability tokens dominate; outputs can feel "drunk" | Avoid for most tasks | 
+
+
+Max tokens cap how long the response can be. One roughly equals 0.75 enclist works so 100 tokens usually equalls about 75 words. If the value is too low you are cut off mid response, too high and the LLM will produce unnecessayr ramble which can be costly on paid plans.
+
+Common token budget: 
+- Quick answer or tight summary: 50 - 150  tokens
+- Detailed explanations: 500 - 1000 tokens
+- Full articles or reports: 2000+ tokens
+
+Max tokens are the ceiling, not the target so a model may not use them all.
+
+Top-p (nucleus sampling) instead of turning up or down the randomness across all possible words, top-p sets a shortlist. Set top-p to 0.9, and the model only considers words that together account for 90% of the likely options. The unlikely tail gets cut off entirely. The higher the value, the bigger the shortlist; the lower the value, the more restricted the model's choices.
+
+In general, it is advised to adjust temperature OR top-p, but not both. Using both simultaneously creates unpredictable interactions because you're stacking two randomness controls. Temperature is good for most tasks; it's simpler, more intuitive, and widely understood. Top-p is better when you need the model to adapt its creativity based on context.
+
+Context Window: The Memory Limit
+
+Every model has a context window: its maximum "working memory" measured in tokens. Modern LLMs range from 8k tokens (older GPT-3.5) to 1M+ tokens (Gemini 1.5 Pro). Claude 3.5 Sonnet handles 200k tokens, enough for 150,000 words or 500 pages of text. Exceed this limit and the model silently truncates earlier context. It literally forgets the start of your conversation.
+
+>See it Live
+>
+>Try this experiment: prompt "Explain SQL injection" with temperature 0.0, then 1.0. At 0.0, you'll get a textbook definition. At higher temperatures, expect creative tangents, maybe even fictional anecdotes. Adjust max tokens from 50 to 500; watch the explanation expand from a tweet to an essay. These parameters don't change what the model knows; they change how it expresses that knowledge. Master them and you become a graduate prompt engineer.
+
+
+## Questions
+What is the term for the smallest units that an LLM breaks text into in order to process it?
+**Tokens**
+
+What parameter would you set to 0.0 to make an LLM behave as close to deterministic as possible?
+**Temperature**
+
+What parameter restricts which tokens the model considers by limiting selection to a cumulative probability mass?
+**Top-p**
+
+What term describes the maximum working memory of an LLM, measured in tokens?
+**Context window**
+
