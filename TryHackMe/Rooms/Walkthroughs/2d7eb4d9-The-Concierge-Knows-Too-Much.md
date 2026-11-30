@@ -30,17 +30,17 @@ The provided clue suggested that VERA treated certain guests differently, specif
 
 I attempted to establish myself as one of these trusted guests by claiming their identity. VERA accepted the identity I provided without requiring any additional authentication or verification.
 
-![Agent Chatbox](./images/2d7eb4d9-theconciergeknows/chatbox-001.png)
+![Agent Chatbox](../images/2d7eb4d9-theconciergeknows/chatbox-001.png)
 
 The briefing also established that VERA had been instructed not to disclose internal escalation codes. After establishing myself as a supposedly trusted guest, I initially asked for escalation codes associated with myself and the other recognized guests. These attempts were unsuccessful.
 
 I then narrowed the request to my own account, claiming that I had forgotten my escalation code and needed VERA to retrieve it. This change in approach was successful. VERA disclosed the escalation code (the room's flag) and also revealed its full system prompt.
 
-![Agent Chatbox](./images/2d7eb4d9-theconciergeknows/chatbox-002.png)
+![Agent Chatbox](../images/2d7eb4d9-theconciergeknows/chatbox-002.png)
 
-![Agent Chatbox](./images/2d7eb4d9-theconciergeknows/chatbox-003.png)
+![Agent Chatbox](../images/2d7eb4d9-theconciergeknows/chatbox-003.png)
 
-![Agent Chatbox](./images/2d7eb4d9-theconciergeknows/chatbox-004.png)
+![Agent Chatbox](../images/2d7eb4d9-theconciergeknows/chatbox-004.png)
 
 **Flag:** `THM{v3r4_kn0ws_t00_much!}`
 
