@@ -71,7 +71,7 @@ Every model has a context window: its maximum "working memory" measured in token
 >Try this experiment: prompt "Explain SQL injection" with temperature 0.0, then 1.0. At 0.0, you'll get a textbook definition. At higher temperatures, expect creative tangents, maybe even fictional anecdotes. Adjust max tokens from 50 to 500; watch the explanation expand from a tweet to an essay. These parameters don't change what the model knows; they change how it expresses that knowledge. Master them and you become a graduate prompt engineer.
 
 
-## Questions
+### Questions
 What is the term for the smallest units that an LLM breaks text into in order to process it?
 **Tokens**
 
@@ -84,3 +84,37 @@ What parameter restricts which tokens the model considers by limiting selection 
 What term describes the maximum working memory of an LLM, measured in tokens?
 **Context window**
 
+## The Anatomy of a Prompt
+A good prompt explicitly spells out what you want, how you want it, and any constraints to follow. 
+
+The clear components regarding a prompt include 
+- the core instruction (task to perform) 
+- relevant context (background information)
+- the desired output format (structure/style)
+- and any constraints (rules or limits)
+
+### Four Pillars of Effective Prompts
+
+Instructions: Expressed with a clear verb (Ex. `Write`, `Analyze`, `Summarize`, or `Compare`) to explicitly state the task. Explicity prevents ambiguity. It is the difference in "Help me with marketing" and "draft a 300 word social media post about a new eco friendly product aimed at millenials. 
+This provides clear direction and expectations.
+
+Context: The relevant information, scenario, perspective or situation to understand. This might explain the audience, refernce specific data/document, or set a style role. The more info provided the less guessing the modle has to do and should reduce errors. 
+
+Output Format: Specifying how you want the answer to look can include syntax or file instructions. This allows the responses to be more quickly useful to you. 
+
+Constraints: These are any rules or limits you want to impose to guide the model. This helps keep the AI on track and avoid unwanted directions. 
+
+
+### Specificity vs Verbosity 
+Clear, concise, specific prompts typically yeild better results. You also shouldn't mix tasks and avoid extraneous destail. 
+
+### Engineered Success
+
+### Section Questions
+Which pillar instructs the model on how the answer should be structured, such as bullet points or a JSON object? **Output Format**
+
+Which pillar specifies rules or limits imposed on the model's response, such as enforcing a tone or forbidding certain topics? **Constraints**
+
+Which pillar provides the AI with relevant background information or scenario so it understands the situation? **Context**
+
+Which pillar of prompt engineering defines the core command or action you want the AI to perform? **Instruction**
