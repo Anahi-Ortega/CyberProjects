@@ -1,40 +1,116 @@
 # [Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
+
 ![Advent Homescreen](./images/aoc.png)
 
-Happy holidays. You’re on call.
-Everyone in Wareville got the same email: a fully paid December off. They all took it. Now the town’s empty, IT is out of office, and someone’s inside the network. You’re the only one who stayed. Your mission? Save it, one challenge at a time.
+> Happy holidays. You're on call.  
+> Everyone in Wareville got the same email: a fully paid December off. They all took it. Now the town's empty, IT is out of office, and someone’s inside the network. You're the only one who stayed. Your mission? Save it, one challenge at a time.
 
 ![Power On](./images/AoC-01/power-on.png)
 
-I have decided to take part in the TryHackMe Advnet of Cyber to review beginner concepts, practice my hands on skills and enjoy some fun challenges this holiday season. 
+## About the Project
 
-I plan to complete a challenge everyday in confruence with their release and I'll be sharing my own notes then create walkthroughs. 
+I'm participating in [TryHackMe's Advent of Cyber 2026](https://tryhackme.com/adventofcyber26) to refresh foundational cybersecurity concepts, strengthen my technical knowledge, and gain additional hands-on experience through practical security challenges.
+
+This repository will serve as a collection of my personal notes, technical documentation, and challenge walkthroughs throughout the event.
+
+## Learning Objectives
+
+Throughout Advent of Cyber, I aim to:
+
+- **Technical Development:** Refresh foundational knowledge across networking, Linux, Windows, web security, cloud security, and other cybersecurity domains.
+- **Practical Experience:** Apply security concepts through hands-on exercises, investigations, and simulated environments.
+- **Technical Documentation:** Develop structured documentation covering methodologies, tools, findings, and relevant security concepts.
+- **Continuous Learning:** Explore unfamiliar technologies and security practices while strengthening existing knowledge.
+
+## Challenge Index
+
+The following table tracks my progress throughout Advent of Cyber 2026. Each challenge will include links to its corresponding walkthrough and technical notes as they become available.
+
+| Day | Challenge | Walkthrough | Notes | Topics | Status |
+|---|---|---|---|---|---|
+| Warmup | Snow Trail | None | None | Hardware | ✅ |
+| 01 | Who's Home? | [Walkthrough](./Walkthroughs/01-AoC-Whos-Home.md) | [Notes](./Notes/AoC-01.md) | Windows User Accounts | ✅ |
+| 02 | Key Under the Mat | - | - | Password Security | ⬜ |
+| 03 | Gone Phishing | - | - | Phishing | ⬜ |
+| 04 | /home Alone | - | - | Linux CLI | ⬜ |
+| 05 | Open House | - | - | OSINT | ⬜ |
+| 06 | hLLM Alone | - | - | AI - LLM Fundamentals | ⬜ |
+| 07 | Home (Page) Alone | - | - | Web Fundamentals | ⬜ |
+| 08 | Behind Every Door | - | - | Web - Directory Brute Forcing | ⬜ |
+| 09 | Next Door Neighbour | - | - | Web - IDOR | ⬜ |
+| 10 | Let Myself In | - | - | Web - SQL Injection | ⬜ |
+| 11 | Say the Magic Words | - | - | AI - Prompt Injection | ⬜ |
+| 12 | Last Cookie Standing | - | - | Web - Race Conditions | ⬜ |
+| 13 | Neighbourhood Watch | - | - | SOC Fundamentals | ⬜ |
+| 14 | The Pickpocket | - | - | Malware Awareness | ⬜ |
+| 15 | Who Turned Out the Lights | - | - | Network Traffic Analysis | ⬜ |
+| 16 | Footprints in the Snow | - | - | Log Analysis | ⬜ |
+| 17 | Unwrap the Evidence | - | - | Digital Forensics | ⬜ |
+| 18 | Homemade | - | - | Living Off the Land | ⬜ |
+| 19 | Battle Plan | - | - | Offensive Fundamentals | ⬜ |
+| 20 | Casing the Joint | - | - | Enumeration - Nmap | ⬜ |
+| 21 | Top of the Stairs | - | - | Privilege Escalation | ⬜ |
+| 22 | Booby-Trapped Invite | - | - | AI - Indirect Prompt Injection | ⬜ |
+| 23 | IAM Home Alone | - | - | Cloud - AWS | ⬜ |
+| Grand Finale | Merry Christmas, Ya Filthy Animal | - | - | Capstone | ⬜ |
+
+### Status Legend
+
+- ⬜ Not Released
+- 🟡 In Progress
+- ✅ Complete
+
+## Repository Structure
+
+The repository is organized into separate directories to distinguish between technical notes, challenge walkthroughs, and supporting materials.
+
+```text
+Advent-of-Cyber-2026/
+│
+├── images/
+│   ├── AoC-01/
+│   ├── AoC-02/
+│   └── aoc.png
+│
+├── Notes/
+│   ├── AoC-01.md
+│   ├── AoC-02.md
+│   └── ...
+│
+├── Walkthroughs/
+│   ├── 01-AoC-Whos-Home.md
+│   ├── 02-AoC-Key-Under-the-Mat.md
+│   └── ...
+│
+└── README.md
+```
+
+| Directory | Description |
+|---|---|
+| `Notes/` | Technical notes covering concepts, terminology, commands, tools, and technologies encountered throughout each challenge. |
+| `Walkthroughs/` | Step-by-step documentation of challenge methodologies, investigations, commands, and solutions. |
+| `images/` | Supporting screenshots, diagrams, and visual references used throughout the documentation. |
+
+## Tools & Technologies
+
+| Category | Tools / Technologies |
+|---|---|
+| Operating Systems | Windows, Linux, Kali Linux |
+| Networking | Nmap, Wireshark |
+| Web Security | Burp Suite, SQL |
+| Security Operations | SIEM, Log Analysis |
+| Cloud Security | AWS |
+| AI Security | Large Language Models (LLMs), Prompt Injection |
+
+*Note: Technologies will be added as they are encountered and used throughout the challenges.*
+
+## Resources & References
+
+- [TryHackMe - Advent of Cyber 2026](https://tryhackme.com/adventofcyber26)
 
 
-| Day | Name | Documents | Topic | Status | 
-|---|---|---|---|---|
-| Warmup | Snow Trail | In Progress | Hardware | ✅ |
-| 01 | Who's Home? | [Walkthrough (In Progress)](./Walkthroughs/01-AoC-Whos-Home.md) • [Notes](./Notes/AoC-01.md) | User Accounts - Windows| ✅ |
-| 02 | Key Under the Mat |  | Password Security |  |
-| 03 | Gone Phishing | - | Phishing | - |
-| 04 |/home Alone| - | Linux CLI | - |
-| 05 | Open House | - | OSINT | - |
-| 06 | hLLM Alone | - | AI - LLM Fundamentals | - |
-| 07 | Home (Page) Alone | - | Web Fundamentals | - |
-| 08 | Behind Every Door | - | Web - Directory Brute Forcing | - |
-| 09 | Next Door Neighbour | - | Web - IDOR | - |
-| 10 | Let Myself In | - | Web - SQL Injection | - |
-| 11 | Say the Magic Words | - | AI - Prompt Injection | - |
-| 12 | Last Cookie Standing | - | Web Race Conditions | - |
-| 13 | Neighbourhood Watch | - | SOC Fundamentals | - |
-| 14 | The Pickpocket | - | Malware Awareness | - |
-| 15 | Who Turned Out the Lights | - | Network Traffic Analysis | - |
-| 16 | Footprints in the Snow | - | Log Analysis | - |
-| 17 | Unwrap the Evidence | - | Digital Forensics | - |
-| 18 | Homemade | - | Living Off the Land | - |
-| 19 | Battle Plan | - | Offensive Fundamentals | - |
-| 20 | Casing the Joint | - | Enumeration - Nmap | - |
-| 21 | Top of the Stairs | - | Privilege Escalation | - |
-| 22 | Booby-Trapped Invite | - | AI - Indirect Prompt Injection | - |
-| 23 | IAM Home Alone | - | Cloud - AWS | - |
-| Grand Finale | Merry Christmas, Ya Filthy Animal | - | Capstone | - |
+## Disclaimer
+
+This repository is an independent educational project created to document my participation in TryHackMe's Advent of Cyber 2026.
+
+All walkthroughs and notes represent my own learning experiences, interpretations, and documentation of the challenges. This repository is intended for educational purposes and should not be considered a replacement for official TryHackMe materials.
