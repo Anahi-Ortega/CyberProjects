@@ -30,7 +30,7 @@ Identify which password characteristics make an account susceptible to attacks.
 
 We then review a list of 20 passwords to determine whether they possess the characteristics of strong passwords and are resistant to cracking attempts.
 
-**Results:**
+**Results:**  
 ![Score](../images/AoC-02/score.png)
 
 
