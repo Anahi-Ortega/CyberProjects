@@ -30,7 +30,7 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 |---|---|---|---|---|---|
 | Warmup | Snow Trail | None | None | Hardware | ✅ |
 | 01 | Who's Home? | [Walkthrough](./Walkthroughs/01-AoC-Whos-Home.md) | [Notes](./Notes/AoC-01.md) | Windows User Accounts | ✅ |
-| 02 | Key Under the Mat | - | - | Password Security | ⬜ |
+| 02 | Key Under the Mat | [Walkthrough](./Walkthroughs/02-Aoc-Key-Under-the-Mat.md) | [Notes](./Notes/AoC-02.md) | Password Security | ✅ |
 | 03 | Gone Phishing | - | - | Phishing | ⬜ |
 | 04 | /home Alone | - | - | Linux CLI | ⬜ |
 | 05 | Open House | - | - | OSINT | ⬜ |
@@ -87,7 +87,7 @@ Advent-of-Cyber-2026/
 
 | Directory | Description |
 |---|---|
-| `Notes/` | Technical notes covering concepts, terminology, commands, tools, and technologies encountered throughout each challenge. |
+| `Notes/` | Informal notes covering concepts, terminology, commands, tools, and technologies encountered throughout each challenge. |
 | `Walkthroughs/` | Step-by-step documentation of challenge methodologies, investigations, commands, and solutions. |
 | `images/` | Supporting screenshots, diagrams, and visual references used throughout the documentation. |
 
