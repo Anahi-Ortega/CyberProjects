@@ -10,7 +10,7 @@ Follow the trail, uncover the hidden connection, and find what was left behind.
 - Submit the flag.
 ### Clues Provided
 **@0xMia** · posted 40 min after room unlock  
-"okay the resort's new brochure photo is giving... suspiciously perfect 🤖 something about it feels off, not gonna say more #HackerHolidays"
+>"okay the resort's new brochure photo is giving... suspiciously perfect 🤖 something about it feels off, not gonna say more #HackerHolidays"
 
 ![The Brochure](../images/081f3e36-thebrochure/thebrochure.png)
 
