@@ -1,3 +1,5 @@
+# /home Alone
+
 `pwd` - print working directory  
 `ls` - lists directory contnets  
 `ls -l` - gives a more detials view   

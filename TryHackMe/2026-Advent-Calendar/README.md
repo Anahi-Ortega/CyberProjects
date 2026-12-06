@@ -31,9 +31,9 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | Warmup | Snow Trail | None | None | Hardware | ✅ |
 | 01 | Who's Home? | [Walkthrough](./Walkthroughs/01-AoC-Whos-Home.md) | [Notes](./Notes/AoC-01.md) | Windows User Accounts | ✅ |
 | 02 | Key Under the Mat | [Walkthrough](./Walkthroughs/02-Aoc-Key-Under-the-Mat.md) | [Notes](./Notes/AoC-02.md) | Password Security | ✅ |
-| 03 | Gone Phishing | - | - | Phishing | ⬜ |
-| 04 | /home Alone | - | - | Linux CLI | ⬜ |
-| 05 | Open House | - | - | OSINT | ⬜ |
+| 03 | Gone Phishing | [Walkthrough](./Walkthroughs/03-AoC-Gone-Phishing.md) | [Notes](./Notes/AoC-03.md) | Phishing | ✅ |
+| 04 | /home Alone | [Walkthrough](./Walkthroughs/04-AoC-home-Alone.md) | [Notes](./Walkthroughs/04-AoC-home-Alone.md) | Linux CLI | ✅ |
+| 05 | Open House | [Walkthrough](./Walkthroughs/05-AoC-Open-House.md) | [Notes](./Notes/AoC-05.md) | OSINT | ✅ |
 | 06 | hLLM Alone | - | - | AI - LLM Fundamentals | ⬜ |
 | 07 | Home (Page) Alone | - | - | Web Fundamentals | ⬜ |
 | 08 | Behind Every Door | - | - | Web - Directory Brute Forcing | ⬜ |
