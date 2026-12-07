@@ -34,7 +34,7 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 03 | Gone Phishing | [Walkthrough](./Walkthroughs/03-AoC-Gone-Phishing.md) | [Notes](./Notes/AoC-03.md) | Phishing | ✅ |
 | 04 | /home Alone | [Walkthrough](./Walkthroughs/04-AoC-home-Alone.md) | [Notes](./Walkthroughs/04-AoC-home-Alone.md) | Linux CLI | ✅ |
 | 05 | Open House | [Walkthrough](./Walkthroughs/05-AoC-Open-House.md) | [Notes](./Notes/AoC-05.md) | OSINT | ✅ |
-| 06 | hLLM Alone | - | - | AI - LLM Fundamentals | ⬜ |
+| 06 | hLLM Alone | [Walkthrough](./Walkthroughs/06-AoC-hLLM-Alone.md) | [Notes](./Notes/AoC-06.md) | AI - LLM Fundamentals | ✅ |
 | 07 | Home (Page) Alone | - | - | Web Fundamentals | ⬜ |
 | 08 | Behind Every Door | - | - | Web - Directory Brute Forcing | ⬜ |
 | 09 | Next Door Neighbour | - | - | Web - IDOR | ⬜ |
