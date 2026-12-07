@@ -1,0 +1,139 @@
+{
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/master/Schemata/sarif-schema-2.1.0.json",
+  "version": "2.1.0",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "name": "ClausCodeScanner",
+          "version": "2.4.0-ho-ho-ho",
+          "informationUri": "https://northpole.local/security/scanner",
+          "rules": [
+            {
+              "id": "CCC-001",
+              "name": "HardcodedCredentials",
+              "shortDescription": {
+                "text": "Hardcoded credentials detected"
+              },
+              "fullDescription": {
+                "text": "A secret key, password, or API token is assigned as a string literal in source code. Anyone with access to the repository — including version control history — can retrieve this secret. Store secrets in environment variables or a dedicated secrets manager."
+              },
+              "helpUri": "https://cwe.mitre.org/data/definitions/798.html",
+              "properties": {
+                "tags": ["security", "credentials"],
+                "precision": "high",
+                "problem.severity": "error"
+              }
+            },
+            {
+              "id": "CCC-002",
+              "name": "SQLInjection",
+              "shortDescription": {
+                "text": "Potential SQL injection vulnerability"
+              },
+              "fullDescription": {
+                "text": "User-controlled data is interpolated directly into a SQL query string. An attacker can craft input that escapes the intended query and reads, modifies, or deletes arbitrary data. Use parameterized queries (prepared statements) to separate SQL code from data."
+              },
+              "helpUri": "https://cwe.mitre.org/data/definitions/89.html",
+              "properties": {
+                "tags": ["security", "injection"],
+                "precision": "high",
+                "problem.severity": "error"
+              }
+            },
+            {
+              "id": "CCC-003",
+              "name": "OSCommandInjection",
+              "shortDescription": {
+                "text": "Potential OS command injection"
+              },
+              "fullDescription": {
+                "text": "User-controlled data is concatenated into a string executed as a shell command via os.system(). An attacker can inject shell metacharacters (e.g. ; && |) to run arbitrary commands on the host. Replace os.system() with Python file I/O or subprocess.run() with arguments as a list, never a shell string."
+              },
+              "helpUri": "https://cwe.mitre.org/data/definitions/78.html",
+              "properties": {
+                "tags": ["security", "injection"],
+                "precision": "high",
+                "problem.severity": "error"
+              }
+            }
+          ]
+        }
+      },
+      "results": [
+        {
+          "ruleId": "CCC-001",
+          "ruleIndex": 0,
+          "level": "error",
+          "message": {
+            "text": "Hardcoded secret key 'santaIsReal2024!' found in variable assignment. If this repository is ever shared or its history inspected, the secret will be exposed. Replace with: SECRET_KEY = os.environ.get('SECRET_KEY')"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "registry.py",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 11,
+                  "startColumn": 1,
+                  "endLine": 11,
+                  "endColumn": 34
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CCC-002",
+          "ruleIndex": 1,
+          "level": "error",
+          "message": {
+            "text": "SQL query in find_gifts_for() uses an f-string to embed 'recipient'. A malicious input such as \"' OR '1'='1\" would return all rows. Replace with: cursor.execute(\"SELECT gift_name, sender FROM gifts WHERE recipient = ?\", (recipient,))"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "registry.py",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 19,
+                  "startColumn": 5,
+                  "endLine": 21,
+                  "endColumn": 16
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CCC-003",
+          "ruleIndex": 2,
+          "level": "error",
+          "message": {
+            "text": "log_delivery() passes a user-controlled 'location' string directly to os.system(). Input like \"Lapland; rm -rf /\" would execute the injected command. Replace with Python file I/O: open('/var/log/sleigh.log', 'a').write(f'Delivered to: {location}\\n'), or subprocess.run() with a list of arguments."
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "registry.py",
+                  "uriBaseId": "%SRCROOT%"
+                },
+                "region": {
+                  "startLine": 39,
+                  "startColumn": 5,
+                  "endLine": 39,
+                  "endColumn": 67
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
