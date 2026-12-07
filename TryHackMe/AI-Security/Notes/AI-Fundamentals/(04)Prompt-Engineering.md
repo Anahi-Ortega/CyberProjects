@@ -172,3 +172,102 @@ This reveals the attack surface that when a system and user imput merge into a s
 What type of prompt is developer-defined, persistent, and remains constant across all sessions? **System prompt**
 
 What is the term for the intended order of priority between system and user instructions in an LLM application? **Instruction hierarchy**
+
+## Advanced Prompting Techniques 
+Here we will learn distict methodologies to help get the most out of your prompts.
+
+### The Shot Spectrum
+
+**Shot** - refers to the training examples you provide within your prompt 
+
+**Zero-shot** - gives the model a task with no examples relying entirely on pretrained knowledge. This is effective for simple questions where domain-specific patterns or requirements do not apply.   
+Example: 
+```
+Classify this log entry as INFO, WARN, or ERROR:
+"2025-02-17 14:23:11 Failed to connect to database after 3 retries"
+```
+**One Shot** - adds a single example to guide style and format, this significantly improves accuracy when format matters. The model can still struggle with edge cases  
+Example: 
+```
+Extract vulnerability info as JSON:
+Example: "SQL injection in login.php line 47" → {"type": "SQL injection", "file": "login.php", "line": 47}
+Now extract: "XSS vulnerability in search.js line 203"
+```
+
+**Few-shot** - includes 2-5 examples (best if they are diverse) so the model can recognize patterns and cover different scenarios. Dramatically improves performance on complex tasks  
+Example: 
+```
+Classify these authentication events:
+- "User admin logged in from 192.168.1.100" → NORMAL
+- "Failed login attempt for root from 203.0.113.42" → SUSPICIOUS
+- "5 failed logins for user bob in 10 seconds" → ATTACK
+Now classify: "User guest logged in from 10.0.0.5 at 3:47 AM"
+```
+
+**In-context Learning** - the model learns directly from examples embedded in your prompt rather than through traditional training
+
+### Chain-of-Thought (CoT)
+**Standard prompting** - gets answers  
+**Chain of thought prompting** - asks models to break down complex tasks into intermediate steps instead of jumping to the conclusion, this gets reasoning
+
+You can get the model to follow it's reasoning steps by adding some of your own reasoning to your shot examples.  
+
+Example:   
+Instead of giving the model:
+```
+Q: A user downloaded "invoice.pdf.exe" from an email. Should this be flagged?
+A: Yes, suspicious.
+Q: A user accessed the admin panel from 192.168.1.50 at 2 AM. Suspicious?
+```
+We provide: 
+```
+Q: A user downloaded "invoice.pdf.exe" from an email. Should this be flagged?
+A: Let me analyse this: First, the file has a double extension (.pdf.exe), which is a common technique to disguise executables. Second, it came from email, a frequent malware delivery vector. Third, legitimate PDFs don't have .exe extensions. This exhibits two red flags: masquerading and suspicious origin. Answer: Yes, flag as high-priority threat.
+Q: A user accessed the admin panel from 192.168.1.50 at 2 AM. Suspicious?
+        
+``` 
+
+Newer models have this "reasoning" built into them to improve their logic, puzzles, multi-hop and performance. 
+
+
+> Reasoning chains only work on modles above 100B parameters. Smaller models develop chains that seem coherent but lead to wrong answers.
+
+Zero-shot CoT: just add "Let's think step by step" to your prompt, drastically improves reasoning without you providing any example.  
+Example: 
+```
+Analyse this security incident and explain your reasoning step by step:
+"User downloaded ransomware.exe, antivirus quarantined it, but 3 hours later 50 files were encrypted."
+```
+
+### Prompt Templates 
+For streamlining AI tool usage. Templates are standardised structures for recurring tasks.  
+Example: 
+```
+Review this [LANGUAGE] code for [VULNERABILITY_TYPES]:
+Context: [PURPOSE]
+Code: [CODE_BLOCK]
+Output format:
+1. Vulnerabilities found (severity: critical/high/medium/low)
+2. Affected lines
+3. Remediation steps
+4. Example secure code
+```
+Templates can ensure consistency, reduce cognitive load, and bake in best practices. 
+
+### When to Use
+These techniques are more specialized and appropriate for specific contexts.  
+**Zero-shot:** Simple, well-defined tasks where instructions are clear  
+**One-shot:** Format clarification or style guidance needed  
+**Few-shot:** Complex patterns, domain-specific outputs, multiple edge cases  
+**Chain-of-Thought:** Multi-step reasoning, security analysis requiring justification, debugging complex logic  
+**Templates:** Repeatable tasks, team standardisation, quality control
+
+### Section Questions: 
+What is the term for the prompting technique introduced by Google researchers in 2022 that asks models to break tasks into intermediate reasoning steps? **Chain-of-Thought**
+
+What prompting technique involves providing no examples and relying entirely on the model's pre-trained knowledge? **Zero-shot**
+
+What prompting technique involves saving and reusing a standardised prompt structure for recurring tasks? **Prompt templates**
+
+What simple phrase can be added to a prompt to trigger Zero-shot Chain-of-Thought reasoning? **Let's think step by step**
+
