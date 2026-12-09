@@ -36,7 +36,7 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 05 | Open House | [Walkthrough](./Walkthroughs/05-AoC-Open-House.md) | [Notes](./Notes/AoC-05.md) | OSINT | ✅ |
 | 06 | hLLM Alone | [Walkthrough](./Walkthroughs/06-AoC-hLLM-Alone.md) | [Notes](./Notes/AoC-06.md) | AI - LLM Fundamentals | ✅ |
 | 07 | Home (Page) Alone | [Walkthrough](../2026-Advent-Calendar/Walkthroughs/07-Home(Page)-Alone.md) | [Notes](../2026-Advent-Calendar/Notes/AoC-07.md) | Web Fundamentals | ✅ |
-| 08 | Behind Every Door | - | - | Web - Directory Brute Forcing | ⬜ |
+| 08 | Behind Every Door | [Walkthrough](./Walkthroughs/08-Behind-Every-Door.md) | [Notes](./Notes/AoC-08.md) | Web - Directory Brute Forcing | ✅ |
 | 09 | Next Door Neighbour | - | - | Web - IDOR | ⬜ |
 | 10 | Let Myself In | - | - | Web - SQL Injection | ⬜ |
 | 11 | Say the Magic Words | - | - | AI - Prompt Injection | ⬜ |
