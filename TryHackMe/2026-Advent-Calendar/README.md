@@ -32,15 +32,15 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 01 | Who's Home? | [Walkthrough](./Walkthroughs/01-AoC-Whos-Home.md) | [Notes](./Notes/AoC-01.md) | Windows User Accounts | ✅ |
 | 02 | Key Under the Mat | [Walkthrough](./Walkthroughs/02-Aoc-Key-Under-the-Mat.md) | [Notes](./Notes/AoC-02.md) | Password Security | ✅ |
 | 03 | Gone Phishing | [Walkthrough](./Walkthroughs/03-AoC-Gone-Phishing.md) | [Notes](./Notes/AoC-03.md) | Phishing | ✅ |
-| 04 | /home Alone | [Walkthrough](./Walkthroughs/04-AoC-home-Alone.md) | [Notes](./Walkthroughs/04-AoC-home-Alone.md) | Linux CLI | ✅ |
+| 04 | /home Alone | [Walkthrough](./Walkthroughs/04-AoC-home-Alone.md) | [Notes](./Notes/AoC-04.md) | Linux CLI | ✅ |
 | 05 | Open House | [Walkthrough](./Walkthroughs/05-AoC-Open-House.md) | [Notes](./Notes/AoC-05.md) | OSINT | ✅ |
 | 06 | hLLM Alone | [Walkthrough](./Walkthroughs/06-AoC-hLLM-Alone.md) | [Notes](./Notes/AoC-06.md) | AI - LLM Fundamentals | ✅ |
-| 07 | Home (Page) Alone | [Walkthrough](../2026-Advent-Calendar/Walkthroughs/07-Home(Page)-Alone.md) | [Notes](../2026-Advent-Calendar/Notes/AoC-07.md) | Web Fundamentals | ✅ |
-| 08 | Behind Every Door | [Walkthrough](./Walkthroughs/08-Behind-Every-Door.md) | [Notes](./Notes/AoC-08.md) | Web - Directory Brute Forcing | ✅ |
+| 07 | Home (Page) Alone | [Walkthrough](./Walkthroughs/07-AoC-Home(Page)-Alone.md) | [Notes](./Notes/AoC-07.md) | Web Fundamentals | ✅ |
+| 08 | Behind Every Door | [Walkthrough](./Walkthroughs/08-AoC-Behind-Every-Door.md) | [Notes](./Notes/AoC-08.md) | Web - Directory Brute Forcing | ✅ |
 | 09 | Next Door Neighbour | [Walkthrough](./Walkthroughs/09-AoC-Next-Door-Neighbour.md) | [Notes](./Notes/AoC-09.md) | Web - IDOR | ✅ |
 | 10 | Let Myself In | [Walkthrough](./Walkthroughs/10-AoC-Let-Myself-In.md) | [Notes](./Notes/AoC-10.md) | Web - SQL Injection | ✅ |
-| 11 | Say the Magic Words | [Walkthrough](./Notes/AoC-11.md) | [Notes](./Notes/AoC-11.md) | AI - Prompt Injection | ✅ |
-| 12 | Last Cookie Standing | [Walkthrough](./Walkthroughs/12-Lat-Cookie-Standing.md) | [Notes](./Notes/AoC-12.md) | Web - Race Conditions | ✅ |
+| 11 | Say the Magic Words | [Walkthrough](./Walkthroughs/11-AoC-Say-the-Magic-Words.md) | [Notes](./Notes/AoC-11.md) | AI - Prompt Injection | ✅ |
+| 12 | Last Cookie Standing | [Walkthrough](./Walkthroughs/12-Last-Cookie-Standing.md) | [Notes](./Notes/AoC-12.md) | Web - Race Conditions | ✅ |
 | 13 | Neighbourhood Watch | [Walkthrough](./Walkthroughs/13-AoC-Neighbourhood-Watch.md) | [Notes](./Notes/AoC-13.md) | SOC Fundamentals | 🟡 |
 | 14 | The Pickpocket | - | - | Malware Awareness | ⬜ |
 | 15 | Who Turned Out the Lights | - | - | Network Traffic Analysis | ⬜ |
