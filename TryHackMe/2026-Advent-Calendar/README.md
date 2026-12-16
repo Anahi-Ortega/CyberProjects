@@ -95,14 +95,18 @@ Advent-of-Cyber-2026/
 
 | Category | Tools / Technologies |
 |---|---|
-| Operating Systems | Windows, Linux, Kali Linux |
-| Networking | Nmap, Wireshark |
-| Web Security | Burp Suite, SQL |
-| Security Operations | SIEM, Log Analysis |
-| Cloud Security | AWS |
-| AI Security | Large Language Models (LLMs), Prompt Injection |
+| Operating Systems | [Windows](./Walkthroughs/01-AoC-Whos-Home.md), [Linux](./Walkthroughs/04-AoC-home-Alone.md), Kali Linux |
+| Networking | [DNS](./Walkthroughs/07-AoC-Home(Page)-Alone.md), [HTTP](./Walkthroughs/07-AoC-Home(Page)-Alone.md), Nmap, Wireshark |
+| Web Security | [Directory Enumeration (Gobuster)](./Walkthroughs/08-AoC-Behind-Every-Door.md), [IDOR](./Walkthroughs/09-AoC-Next-Door-Neighbour.md), [SQL Injection](./Walkthroughs/10-AoC-Let-Myself-In.md), [Race Conditions](./Walkthroughs/12-Last-Cookie-Standing.md), Burp Suite |
+| OSINT & Digital Forensics | [File Metadata Analysis (exiftool)](./Walkthroughs/05-AoC-Open-House.md), [Username Pivoting (Sherlock)](./Walkthroughs/05-AoC-Open-House.md) |
+| Password Security | [MFA](./Walkthroughs/02-Aoc-Key-Under-the-Mat.md), [Credential Stuffing](./Walkthroughs/02-Aoc-Key-Under-the-Mat.md) |
+| Social Engineering | [Phishing Analysis](./Walkthroughs/03-AoC-Gone-Phishing.md) |
+| Scripting | [Python](./Walkthroughs/12-Last-Cookie-Standing.md) |
+| Security Operations | [SIEM](./Walkthroughs/13-AoC-Neighbourhood-Watch.md), [Log Analysis](./Walkthroughs/13-AoC-Neighbourhood-Watch.md) |
+| Cloud Security | [AWS](./Walkthroughs/04-AoC-home-Alone.md) |
+| AI Security | [Large Language Models (LLMs)](./Walkthroughs/06-AoC-hLLM-Alone.md), [Prompt Injection](./Walkthroughs/11-AoC-Say-the-Magic-Words.md) |
 
-*Note: Technologies will be added as they are encountered and used throughout the challenges.*
+*Note: Technologies will be added as they are encountered and used throughout the challenges. Each linked entry points to a walkthrough where that tool or technique was actually used; a few (AWS, Nmap, Wireshark, Burp Suite) are listed in anticipation of later days in the calendar and are not yet linked.*
 
 ## Resources & References
 
