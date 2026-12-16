@@ -15,4 +15,32 @@ She cannot walk to every computer in town, and she does not need to, because eve
 
 ### Clues Provided 
 ## Walkthrough
+
+```
+Time:         08:05
+Source:       MCSKIDY-SOC
+Destination:  HOUSE-GENERATOR
+Alert:        Generator controller accessed
+```
+We check the maintenance schedule to confirm whether or not this could have been a legitamate connection.
+
+[]()
+The posted maintenance schedule clears this as part of a planned event. So we an mark this as expected activity. 
+
+The alert that arrived as the town lost power: 
+```
+Alert:  Grid controller heartbeat lost
+Asset:  GRID-TRAIN-01
+Raised: 08:15
+```
+
+Here is the timeline of alerts:
+| Time | Source | Destination | Result |
+|---|---|---|---|
+| 08:11 | GRID-TRAIN-01 |updates.wareville.local | Allowed |
+| 08:12 | TBFC-LAPTOP-07 | GRID-TRAIN-01 | Test account sign-in |
+| 08:13 | GRID-TRAIN-01 | 10.10.24.19 | Allowed (three connections) |
+| 08:14 | GRID-TRAIN-01 | soc.wareville.local | Controller stopped sending its heartbeat |
+
+
 ## Lessons Learned

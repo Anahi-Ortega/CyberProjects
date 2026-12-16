@@ -39,9 +39,9 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 08 | Behind Every Door | [Walkthrough](./Walkthroughs/08-Behind-Every-Door.md) | [Notes](./Notes/AoC-08.md) | Web - Directory Brute Forcing | ✅ |
 | 09 | Next Door Neighbour | [Walkthrough](./Walkthroughs/09-AoC-Next-Door-Neighbour.md) | [Notes](./Notes/AoC-09.md) | Web - IDOR | ✅ |
 | 10 | Let Myself In | [Walkthrough](./Walkthroughs/10-AoC-Let-Myself-In.md) | [Notes](./Notes/AoC-10.md) | Web - SQL Injection | ✅ |
-| 11 | Say the Magic Words | [Walkthroughs](./Notes/AoC-11.md) | [Notes](./Notes/AoC-11.md) | AI - Prompt Injection | ✅ |
-| 12 | Last Cookie Standing | [Walkthroughs](./Walkthroughs/12-Lat-Cookie-Standing.md) | [Notes](./Notes/AoC-12.md) | Web - Race Conditions | ✅ |
-| 13 | Neighbourhood Watch | - | - | SOC Fundamentals | ⬜ |
+| 11 | Say the Magic Words | [Walkthrough](./Notes/AoC-11.md) | [Notes](./Notes/AoC-11.md) | AI - Prompt Injection | ✅ |
+| 12 | Last Cookie Standing | [Walkthrough](./Walkthroughs/12-Lat-Cookie-Standing.md) | [Notes](./Notes/AoC-12.md) | Web - Race Conditions | 🟡 |
+| 13 | Neighbourhood Watch | [Walkthrough](./Walkthroughs/13-AoC-Neighbourhood-Watch.md) | [Notes](./Notes/AoC-13.md) | SOC Fundamentals | 🟡 |
 | 14 | The Pickpocket | - | - | Malware Awareness | ⬜ |
 | 15 | Who Turned Out the Lights | - | - | Network Traffic Analysis | ⬜ |
 | 16 | Footprints in the Snow | - | - | Log Analysis | ⬜ |
