@@ -42,9 +42,9 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 11 | Say the Magic Words | [Walkthrough](./Walkthroughs/11-AoC-Say-the-Magic-Words.md) | [Notes](./Notes/AoC-11.md) | AI - Prompt Injection | ✅ |
 | 12 | Last Cookie Standing | [Walkthrough](./Walkthroughs/12-Last-Cookie-Standing.md) | [Notes](./Notes/AoC-12.md) | Web - Race Conditions | ✅ |
 | 13 | Neighbourhood Watch | [Walkthrough](./Walkthroughs/13-AoC-Neighbourhood-Watch.md) | [Notes](./Notes/AoC-13.md) | SOC Fundamentals | 🟡 |
-| 14 | The Pickpocket | - | - | Malware Awareness | ⬜ |
-| 15 | Who Turned Out the Lights | - | - | Network Traffic Analysis | ⬜ |
-| 16 | Footprints in the Snow | - | - | Log Analysis | ⬜ |
+| 14 | The Pickpocket | [Walkthrough](./Walkthroughs/14-AoC-The-Pickpocket.md) | [Notes](./Notes/AoC-14.md) | Malware Awareness | ✅ |
+| 15 | Who Turned Out the Lights | [Walkthrough](./Walkthroughs/15-AoC-Who-Turned-Out-the-Lights.md) | [Notes](./Notes/AoC-15.md) | Network Traffic Analysis | 🟡 |
+| 16 | Footprints in the Snow | - | - | Log Analysis | 🟡 |
 | 17 | Unwrap the Evidence | - | - | Digital Forensics | ⬜ |
 | 18 | Homemade | - | - | Living Off the Land | ⬜ |
 | 19 | Battle Plan | - | - | Offensive Fundamentals | ⬜ |
