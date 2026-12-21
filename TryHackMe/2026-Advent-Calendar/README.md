@@ -44,12 +44,12 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 13 | Neighbourhood Watch | [Walkthrough](./Walkthroughs/13-AoC-Neighbourhood-Watch.md) | [Notes](./Notes/AoC-13.md) | SOC Fundamentals | ✅ |
 | 14 | The Pickpocket | [Walkthrough](./Walkthroughs/14-AoC-The-Pickpocket.md) | [Notes](./Notes/AoC-14.md) | Malware Awareness | ✅ |
 | 15 | Who Turned Out the Lights | [Walkthrough](./Walkthroughs/15-AoC-Who-Turned-Out-the-Lights.md) | [Notes](./Notes/AoC-15.md) | Network Traffic Analysis | ✅ |
-| 16 | Footprints in the Snow | - | - | Log Analysis | 🟡 |
-| 17 | Unwrap the Evidence | - | - | Digital Forensics | ⬜ |
-| 18 | Homemade | - | - | Living Off the Land | ⬜ |
-| 19 | Battle Plan | - | - | Offensive Fundamentals | ⬜ |
-| 20 | Casing the Joint | - | - | Enumeration - Nmap | ⬜ |
-| 21 | Top of the Stairs | - | - | Privilege Escalation | ⬜ |
+| 16 | Footprints in the Snow | [Walkthrough](./Walkthroughs/16-AoC-Footprints-in-the-Snow.md) | [Notes](./Notes/AoC-16.md) | Log Analysis | 🟡 |
+| 17 | Unwrap the Evidence | [Walkthrough](./Walkthroughs/17-AoC-Unwrap-the-Evidence.md) | [Notes](./Notes/AoC-17.md) | Digital Forensics | 🟡 |
+| 18 | Homemade | [Walkthrough](./Walkthroughs/18-AoC-Homemade.md) | [Notes](./Notes/AoC-18.md) | Living Off the Land | 🟡 |
+| 19 | Battle Plan | [Walkthrough](./Walkthroughs/19-AoC-Battle-Plan.md) | [Notes](./Notes/AoC-19.md) | Offensive Fundamentals | 🟡 |
+| 20 | Casing the Joint | [Walkthrough](./Walkthroughs/20-AoC-Casing-the-Joint.md) | [Notes](./Notes/AoC-20.md) | Enumeration - Nmap | 🟡 |
+| 21 | Top of the Stairs |[Walkthrough](./Walkthroughs/21-AoC-Top-of-the-Stairs.md) | [Notes](./Notes/AoC-21.md) | Privilege Escalation | 🟡 |
 | 22 | Booby-Trapped Invite | - | - | AI - Indirect Prompt Injection | ⬜ |
 | 23 | IAM Home Alone | - | - | Cloud - AWS | ⬜ |
 | Grand Finale | Merry Christmas, Ya Filthy Animal | - | - | Capstone | ⬜ |
