@@ -122,9 +122,18 @@ What page did the attacker request to cut the power? **/admin/blackout**
 
 What credentials did the attacker use to log into the Wareville Power Grid admin page? **gridops:black0ut**
 
-Following the streams, what flag did you find?
-
-___{___________________________}
+Following the streams, what flag did you find? **THM{gr1d_g03s_d4rk_1n_w4r3v1ll3}**
 
 
 ## Conclusion
+We opened a real packet capture, filtered out the noise, followed a conversation from start to finish, and used one repeated signature to spot an attacker hiding in plain sight. That is the same core workflow a SOC analyst uses on their first day and on their thousandth.
+
+We can now:
+
+Explain what a packet, an IP address, and a packet capture are
+Open a capture in Wireshark and read the packet list
+Filter a busy capture down to the traffic that matters
+Follow a stream to read a full conversation in plain text
+Read a decoded Authorization header without needing to decode anything ourselves
+Spot a repeated signature shared across an attacker's traffic
+Back in Wareville, McSkidy has what she needs. The repeated signature in the GET Bandits' traffic is now unmistakable, and on her one working monitor, the Power Grid's status finally flickers from red toward green. The lights are not back on yet, but for the first time since the blackout began, she has a lead she can act on.
