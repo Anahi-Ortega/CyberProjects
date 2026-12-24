@@ -1,8 +1,20 @@
 # Cyber Labs 🛡️
 
-A structured portfolio of my **security labs, CTF write-ups and professional-format reports**, documenting my path into cybersecurity across multiple training platforms.
+A structured portfolio of my **security labs, CTF write-ups and professional-format reports**, documenting my continued development in cybersecurity across multiple training platforms.
 
-It serves two purposes: a **learning journal** (what I practiced and what I learned) and a **demonstration of skills** in vulnerability analysis, penetration testing and security operations.
+It serves two purposes: a **learning journal** (what I practiced and what I learned) and a **demonstration of skills** in vulnerability analysis, application security, penetration testing and security operations.
+
+---
+
+## ⭐ Featured
+
+A selection of hands-on exercises and documented work highlighting practical security skills, investigation methodology and technical reporting.
+
+| Project | Area | Description |
+|---|---|---|
+| [SOC Investigation & Incident Analysis](./TryHackMe/SOC-Simulator/) | Security Operations | An exploration of security monitoring and incident investigation through log analysis, threat identification, and evidence-based reporting using Splunk. |
+| [Web Application & API Security Assessments](./PortSwigger-Academy/) | Application Security | A collection of hands-on security assessments exploring web application and API vulnerabilities, their potential impact, and remediation strategies. |
+| [Professional Security Reporting](./Reports/) | Security Documentation | Structured security findings, incident investigations, and assessment reports emphasizing clear technical communication and actionable recommendations. |
 
 ---
 
@@ -10,12 +22,13 @@ It serves two purposes: a **learning journal** (what I practiced and what I lear
 
 | Folder | Platform | What's inside |
 |---|---|---|
-| [`PortSwigger-Academy/`](./PortSwigger-Academy) | PortSwigger Web Security Academy | Lab walkthroughs and study notes (SQL injection, API testing) |
-| [`TryHackMe/`](./TryHackMe) | TryHackMe | AI Security notes and practicals; SOC Simulator (Introduction to Phishing) |
-| [`PicoCTF-Writeups/`](./PicoCTF-Writeups) | picoCTF | Technical walkthroughs: Crack the Gate 1, Flag in Flame, Log Hunt, hashcrack |
-| [`VulnHub-Writeups/`](./VulnHub-Writeups) | VulnHub | Technical walkthrough for Mr. Robot: 1 |
-| [`CyLab/`](./CyLab) | CyLab Security Academy | Study notes and progress link |
-| [`Reports/`](./Reports) | All platforms | **Professional-format reports**: finding, engagement and incident reports in one place |
+| [`PortSwigger-Academy/`](./PortSwigger-Academy) | PortSwigger Web Security Academy | Lab walkthroughs and study notes covering SQL injection, API testing, and web application security. |
+| [`TryHackMe/`](./TryHackMe) | TryHackMe | Hands-on security exercises, SOC Simulator investigations, Advent of Cyber challenges, and security-related notes. |
+| [`SANS-Holiday-Hack/`](./SANS/2026-Holiday-Hack-Challenge) | SANS Holiday Hack Challenge | Holiday Hack Challenge exercises, security puzzles, and technical writeups covering practical cybersecurity concepts. |
+| [`PicoCTF-Writeups/`](./PicoCTF-Writeups) | picoCTF | Archived technical walkthroughs covering foundational cybersecurity challenges. |
+| [`VulnHub-Writeups/`](./VulnHub-Writeups) | VulnHub | Technical walkthroughs and assessment documentation, including Mr. Robot: 1. |
+| [`CyLab/`](./CyLab) | CyLab / Independent Learning | A broader collection of cybersecurity study notes, hands-on exercises, and technical explorations. |
+| [`Reports/`](./Reports) | All platforms | **Professional-format reports**: finding, engagement and incident reports in one place. |
 
 ---
 
@@ -29,7 +42,7 @@ The repo separates *how I learned* from *what I can deliver*:
 
 | Report type | Describes | Example |
 |---|---|---|
-| **Finding report** | One vulnerability: evidence, root cause, impact, remediation, detection | PortSwigger lab findings *(in progress)* |
+| **Finding report** | One vulnerability: evidence, root cause, impact, remediation, and detection | PortSwigger lab findings |
 | **Engagement report** | A full assessment for an executive audience | Mr. Robot: 1 |
 | **Incident report** | One investigated security alert | SOC Simulator: Introduction to Phishing |
 
@@ -39,7 +52,9 @@ See the [Reports index](./Reports/README.md) for the full list, naming conventio
 
 ## 🔹 Tools Featured
 
-Burp Suite (PortSwigger labs), Splunk (SOC Simulator) and the tools used in each CTF and VulnHub walkthrough. Each write-up lists the tools it uses.
+Burp Suite (PortSwigger labs), Splunk (SOC Simulator), and the tools used throughout CTF, web application security, SANS Holiday Hack, and VulnHub exercises.
+
+Tools and techniques are documented within their respective walkthroughs and reports.
 
 ---
 
@@ -49,7 +64,7 @@ Burp Suite (PortSwigger labs), Splunk (SOC Simulator) and the tools used in each
 - [CyLab Security Academy](https://learn.cylabacademy.org/users/sudoScorpion)
 
 > [!NOTE]
-> picoCTF.org is now CyLab Security Academy, so some links in the picoCTF write-ups may no longer resolve.
+> picoCTF.org is now CyLab Security Academy, so some links in the PicoCTF write-ups may no longer resolve. The original PicoCTF writeups are retained as an archive of earlier exercises.
 
 ---
 
