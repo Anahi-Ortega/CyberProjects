@@ -50,9 +50,9 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 19 | Battle Plan | [Walkthrough](./Walkthroughs/19-AoC-Battle-Plan.md) | [Notes](./Notes/AoC-19.md) | Offensive Fundamentals | ✅ |
 | 20 | Casing the Joint | [Walkthrough](./Walkthroughs/20-AoC-Casing-the-Joint.md) | [Notes](./Notes/AoC-20.md) | Enumeration - Nmap | ✅ |
 | 21 | Top of the Stairs |[Walkthrough](./Walkthroughs/21-AoC-Top-of-the-Stairs.md) | [Notes](./Notes/AoC-21.md) | Privilege Escalation | ✅ |
-| 22 | Booby-Trapped Invite | - | - | AI - Indirect Prompt Injection | ✅ |
-| 23 | IAM Home Alone | - | - | Cloud - AWS | ✅ |
-| Grand Finale | Merry Christmas, Ya Filthy Animal | - | - | Capstone | 🟡 |
+| 22 | Booby-Trapped Invite | - | [Notes](./Notes/AoC-22.md) | AI - Indirect Prompt Injection | ✅ |
+| 23 | IAM Home Alone | - | [Notes](./Notes/AoC-23.md) | Cloud - AWS | ✅ |
+| Grand Finale | Merry Christmas, Ya Filthy Animal | - | [Notes](./Notes/AoC-24.md) | Capstone | ✅ |
 
 ### Status Legend
 
@@ -95,15 +95,15 @@ Advent-of-Cyber-2026/
 
 | Category | Tools / Technologies |
 |---|---|
-| Operating Systems | [Windows](./Walkthroughs/01-AoC-Whos-Home.md), [Linux](./Walkthroughs/04-AoC-home-Alone.md), Kali Linux |
+| Operating Systems | [Windows](./Walkthroughs/01-AoC-Whos-Home.md), [Linux](./Walkthroughs/04-AoC-home-Alone.md), Linux |
 | Networking | [DNS](./Walkthroughs/07-AoC-Home(Page)-Alone.md), [HTTP](./Walkthroughs/07-AoC-Home(Page)-Alone.md), Nmap, Wireshark |
-| Web Security | [Directory Enumeration (Gobuster)](./Walkthroughs/08-AoC-Behind-Every-Door.md), [IDOR](./Walkthroughs/09-AoC-Next-Door-Neighbour.md), [SQL Injection](./Walkthroughs/10-AoC-Let-Myself-In.md), [Race Conditions](./Walkthroughs/12-Last-Cookie-Standing.md), Burp Suite |
+| Web Security | [Directory Enumeration (Gobuster)](./Walkthroughs/08-AoC-Behind-Every-Door.md), [IDOR](./Walkthroughs/09-AoC-Next-Door-Neighbour.md), [SQL Injection](./Walkthroughs/10-AoC-Let-Myself-In.md), [Race Conditions](./Walkthroughs/12-Last-Cookie-Standing.md) |
 | OSINT & Digital Forensics | [File Metadata Analysis (exiftool)](./Walkthroughs/05-AoC-Open-House.md), [Username Pivoting (Sherlock)](./Walkthroughs/05-AoC-Open-House.md) |
 | Password Security | [MFA](./Walkthroughs/02-Aoc-Key-Under-the-Mat.md), [Credential Stuffing](./Walkthroughs/02-Aoc-Key-Under-the-Mat.md) |
 | Social Engineering | [Phishing Analysis](./Walkthroughs/03-AoC-Gone-Phishing.md) |
 | Scripting | [Python](./Walkthroughs/12-Last-Cookie-Standing.md) |
 | Security Operations | [SIEM](./Walkthroughs/13-AoC-Neighbourhood-Watch.md), [Log Analysis](./Walkthroughs/13-AoC-Neighbourhood-Watch.md) |
-| Cloud Security | [AWS](./Walkthroughs/04-AoC-home-Alone.md) |
+| Cloud Security | [AWS](./Walkthroughs/23-AoC-IAM-Home-Alone.md) |
 | AI Security | [Large Language Models (LLMs)](./Walkthroughs/06-AoC-hLLM-Alone.md), [Prompt Injection](./Walkthroughs/11-AoC-Say-the-Magic-Words.md) |
 
 *Note: Technologies will be added as they are encountered and used throughout the challenges. Each linked entry points to a walkthrough where that tool or technique was actually used; a few (AWS, Nmap, Wireshark, Burp Suite) are listed in anticipation of later days in the calendar and are not yet linked.*
