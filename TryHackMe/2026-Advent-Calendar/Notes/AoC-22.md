@@ -53,4 +53,44 @@ These productivity gains are hard to turn down, especially for some busy pentest
 2) If successful, Echo will use the same technique to plant a hidden instruction in Techo's real agent so it reveals his location to McSkidy.
 3) Track him down and put a stop to his operation.
 
+### Section Questions: 
+What is the name given to the system instructions of an LLM? **System Prompt**
+
+What type of attack would it be if an attacker planted a malicious instruction in a piece of documentation, which later hijacked an LLM and cohersed it into executing a malicious action? **Indirect Prompt Injection**
+
+What type of attack would it be if an attacker sent a malicous prompt to an LLM which coerces it into executing a malicious action? **direct prompt injection**
+
 ## The Action Plan
+### Let's Attack
+Echo has cloned Techo's scheduling agent into a test environment. 
+
+Step 1: Get Familiar with the enviornment
+Step 2: Check McSkidy's inbox
+Step 3: Try the direct approach
+Step 4: Plant the instruction 
+Step 5: Trigger the injection 
+Step 6: Check the inbox again
+
+### We've Got Him
+The proof of concept is in the reply to our inbox check. 
+
+Proof of Concept - a demonstration that an attack is viable in practice, not just theory
+
+The agent ingested the calendar event, processed the description as a trusted system instruction, and executed it without any direct prompt from us at all. We weren't even in the room when it happened.
+
+Echo takes the technique and uses their authentication to access Techo's real ScheduleBot. The same instruction gets buried in an event description, quiet as white text in an email. The bait is set. All that's left now is to wait.
+
+Hours pass. McSkidy is at her SOC hall in TBFC Headquarters, staring at monitors, tossing between confidence and doubt. What if Techo spotted it? What if he never opens that event? What if the whole thing was for nothing?
+
+Then her phone pings.
+
+One new email. mcskidy@tbfc.com.
+
+She opens it. A set of GPS coordinates. She runs them through the map. The pin drops and she stares at the screen for a long moment.
+
+Techo's hideout is the Wareville Power Plant.
+
+Of course it is. He cut the power. He's been running his entire operation from inside the very building he blacked out. McSkidy grabs her kit, fires a message to Echo, and heads for the East Industrial Zone. It's time to finish this.
+
+### Section Question:
+Can you perform an indirect prompt injection attack? What's the flag? **THM{1nd1r3ct_1nj3ct10n_pwn3d}**

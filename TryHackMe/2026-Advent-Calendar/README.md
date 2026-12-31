@@ -51,7 +51,7 @@ The following table tracks my progress throughout Advent of Cyber 2026. Each cha
 | 20 | Casing the Joint | [Walkthrough](./Walkthroughs/20-AoC-Casing-the-Joint.md) | [Notes](./Notes/AoC-20.md) | Enumeration - Nmap | ✅ |
 | 21 | Top of the Stairs |[Walkthrough](./Walkthroughs/21-AoC-Top-of-the-Stairs.md) | [Notes](./Notes/AoC-21.md) | Privilege Escalation | ✅ |
 | 22 | Booby-Trapped Invite | - | - | AI - Indirect Prompt Injection | ✅ |
-| 23 | IAM Home Alone | - | - | Cloud - AWS | 🟡 |
+| 23 | IAM Home Alone | - | - | Cloud - AWS | ✅ |
 | Grand Finale | Merry Christmas, Ya Filthy Animal | - | - | Capstone | 🟡 |
 
 ### Status Legend
